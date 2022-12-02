@@ -11,6 +11,10 @@
 * Moreno Calderón, Álvaro
 
 ### 18/11/2022 ACTA 2022-01
+
+#### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
+#### Acuerdos y decisiones tomadas
+
 - Se ha creado el documento de Gestión de Codigo y Gestión de Incidencias
 - Se han realizado pruebas sobre los actions y las issues
 - Se han reorganizado las tareas
@@ -20,7 +24,7 @@
 #### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
 #### Acuerdos y decisiones tomadas
 
-    -Se ha decidio modificar las actions para que se analizen las pull request de forma apropiada
-    -Se han modificado la plantillas de los mensajes de commit para que se incluyan etiquetas identificativas
-    -Se ha decidido crear una rama develop en el reositorio central. A esta rama se haran todas las pull request provenientes del repo individual del grupo para comprobar el funcionamiento de los cambos nuevos antes de subir a master.
-    -Se han modificado levemente las etiquetas de las issue para poder ser mas utiles y descriptivas.
+- Se ha decidio modificar las actions para que se analizen las pull request de forma apropiada
+- Se han modificado la plantillas de los mensajes de commit para que se incluyan etiquetas identificativas
+- Se ha decidido crear una rama develop en el reositorio central. A esta rama se haran todas las pull request provenientes del repo individual del grupo para comprobar el funcionamiento de los cambos nuevos antes de subir a master.
+- Se han modificado levemente las etiquetas de las issue para poder ser mas utiles y descriptivas.
