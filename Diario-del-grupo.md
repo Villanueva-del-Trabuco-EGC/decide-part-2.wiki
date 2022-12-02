@@ -17,8 +17,8 @@
 
 ### 29/11/2022 ACTA 2022-02
 
-*Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
-*Acuerdos y decisiones tomadas
+##Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
+##Acuerdos y decisiones tomadas
 
     -Se ha decidio modificar las actions para que se analizen las pull request de forma apropiada
     -Se han modificado la plantillas de los mensajes de commit para que se incluyan etiquetas identificativas
