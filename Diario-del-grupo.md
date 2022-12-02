@@ -10,7 +10,7 @@
 * Cabezas Villalba, Juan Pablo
 * Moreno Calderón, Álvaro
 
-### 18/11/2022
+### 18/11/2022 ACTA 2022-01
 - Se ha creado el documento de Gestión de Codigo y Gestión de Incidencias
 - Se han realizado pruebas sobre los actions y las issues
 - Se han reorganizado las tareas
