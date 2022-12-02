@@ -31,7 +31,7 @@
 
 ### 02/12/2022 ACTA 2022-03
 
-### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
+#### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
 #### Acuerdos y decisiones tomadas
 
 - Se va a crear una action que genere una imagen docker y la suba a dockerhub
