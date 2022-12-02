@@ -1,6 +1,5 @@
 # Diario del equipo de decide-part-villanueva-del-trabuco-2
 
-***
 ### Curso escolar: 2022/2023
 
 ### Asignatura: Evolución y gestión de la configuración
@@ -11,10 +10,6 @@
 * Cabezas Villalba, Juan Pablo
 * Moreno Calderón, Álvaro
 
-### 18/11/2022
-- Se ha creado el documento de Gestión de Codigo y Gestión de Incidencias
-- Se han realizado pruebas sobre los actions y las issues
-- Se han reorganizado las tareas
 ### 18/11/2022
 - Se ha creado el documento de Gestión de Codigo y Gestión de Incidencias
 - Se han realizado pruebas sobre los actions y las issues
