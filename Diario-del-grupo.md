@@ -28,3 +28,11 @@
 - Se han modificado la plantillas de los mensajes de commit para que se incluyan etiquetas identificativas
 - Se ha decidido crear una rama develop en el reositorio central. A esta rama se haran todas las pull request provenientes del repo individual del grupo para comprobar el funcionamiento de los cambos nuevos antes de subir a master.
 - Se han modificado levemente las etiquetas de las issue para poder ser mas utiles y descriptivas.
+
+### 02/12/2022 ACTA 2022-03
+
+### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
+#### Acuerdos y decisiones tomadas
+
+- Se va a crear una action que genere una imagen docker y la suba a dockerhub
+
