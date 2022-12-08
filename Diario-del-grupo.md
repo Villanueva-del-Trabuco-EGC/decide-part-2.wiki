@@ -36,3 +36,10 @@
 
 - Se va a crear una action que genere una imagen docker y la suba a dockerhub
 
+### 08/12/2022 ACTA 2022-04
+
+#### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
+#### Acuerdos y decisiones tomadas
+
+- Al final se decidio no crear la imagen de docker para subir a dockerhub
+- Se ha sincronizado todo el trabajo en el repositorio principal
