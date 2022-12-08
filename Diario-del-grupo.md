@@ -43,3 +43,4 @@
 
 - Al final se decidio no crear la imagen de docker para subir a dockerhub
 - Se ha sincronizado todo el trabajo en el repositorio principal
+- Se ha desplegado el proyecto en pythonanywhere 
