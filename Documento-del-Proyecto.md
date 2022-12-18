@@ -4,14 +4,14 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Cabezas Villalba, Juan Pablo](https://github.com/juacabvil) | 60 | 14 | 419+ 115- | 6 | 4 | Importación del Censo 
 [Martínez Jaén, Javier](https://github.com/javmarjae) | 60 | 20 | 318+ 131- | 2\* | 0 | Autenticación por Correo Electrónico 
 [Moreno Calderón, Álvaro](https://github.com/alvmorcal1) | 60 | 14 |  421+ 70- | 6 | 1 | Voto por Preferencia
-[Soto Santos, Pedro Luis](https://github.com/plss12) | 60 | 13 |  690+ 244- | ZZ | 2 | Ley D'Hont | 
-**TOTAL** | 240  | 61 | 1848+ 560- | tZZ | 7 |
+[Soto Santos, Pedro Luis](https://github.com/plss12) | 60 | 13 |  690+ 244- | 9 | 2 | Ley D'Hont | 
+**TOTAL** | 240  | 61 | 1848+ 560- | 23 | 7 |
 
 ### Integración con otros equipos
 * [decide-part-villanueva-de-trabuco-1](https://github.com/Villanueva-del-Trabuco-EGC/decide-part-1): Los dos grupos tienen sus repositorios correspondientes villanueva del trabuco 1 y 2 donde desarrollarán las funcionalidades dentro de sus repositorios por ramas y luego subirán dichos cambios a los repositorios ya comentados y al repositorio general [villanueva del trabuco](https://github.com/Villanueva-del-Trabuco-EGC/decide). Los miembros del equipo trabajaremos en ramas individuales donde se desarrollarán las tareas que se han asignado.
 
-## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+## Resumen ejecutivo
+Por parte del grupo decide-part-2: se ha añadido la opción de registrarse como usuario de decide, usuario que podrá votar si se añade al censo, vía correo electrónico; importar censo a través de ficheros de datos tales como csv, datos que se cargan automáticamente como usuarios que pueden votar; crear una votación con escaños y poder votar, visualizando finalmente los datos según la Ley D'Hont; y la posibilidad de crear una votación por preferencia, donde el votante no selecciona una opción, sino que establece una prioridad sobre ellas, pudiendo finalmente visualizarlas de una forma diferente a las votaciones al uso.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
