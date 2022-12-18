@@ -49,7 +49,7 @@ Una vez se ha votado se puede decidir terminar la votación y almacenar estos vo
 
 Un voto almacenado tiene un ID del votante, un ID de la votación, un valor a y un valor b, estos dos últimos valores se generan usando el algoritmo de cifrado y son números muy grandes que no dan información sobre la votación.
 
-La tarea de Votación por Preferencia ha modificado de manera leve la forma en que se almacenan votos, ya que en lugar de guardar la opción correspondiente a lo que eligió el usuario, se guarda un número que determina el orden de prioridad de las respuestas, este número se cifra de igual manera que los votos tradicionales.
+La tarea de Votación por Preferencia ha modificado de manera leve la forma en que se almacenan votos, ya que en lugar de guardar la opción correspondiente a lo que eligió el usuario, se guarda un número que determina el orden de prioridad de las respuestas, este número se cifra de igual forma que los votos tradicionales.
 
 #### Recuento/MixNet
 #### Post-Procesado
