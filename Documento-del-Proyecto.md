@@ -26,7 +26,7 @@ Decide es una aplicación para votar de manera online, algo básico es la autent
 Nuestro equipo además pensó adecuado facilitar la capacidad de registro del sistema, de esta forma se ha implementado un registro vía correo electrónico, un usuario introduce su correo, la contraseña que quiere en el sistema y el usuario, entonces recibe un correo electrónico con un enlace al cuál debe ir para verificar su cuenta, y a partir de entonces iniciar sesión con ella. De esta forma se añade un paso extra de seguridad pero a la vez simpleza al sistema.
 
 #### Censo
-Una vez un usuario ha iniciado sesión, es importante determinar dónde puede y dónde no puede votar, es necesario un sistema que prohíba o permita el voto en una votación concreta, aquí entra el subsistema Censo, cada votación tiene un censo asociado, una cantidad de usuarios que pueden votar.
+Una vez que un usuario ha iniciado sesión, es importante determinar dónde puede y dónde no puede votar, es necesario un sistema que prohíba o permita el voto en una votación concreta, aquí entra el subsistema Censo, cada votación tiene un censo asociado, una cantidad de usuarios que pueden votar.
 
 El sistema con el que se añade un censo a decide es muy rudimentario, a mano, dentro de la interfaz de administración de Django, se añade uno a uno el id del usuario e id de votación, si en una votación tienen que votar 1000 personas, hay que añadir las 1000 a mano. 
 
