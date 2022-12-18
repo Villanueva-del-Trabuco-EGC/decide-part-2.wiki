@@ -66,6 +66,14 @@ Con la adición de la Ley D'Hont, el Post-Procesado detecta si la votación tien
 En el caso de las preguntas con prioridad, el sistema de Post-Procesado detecta si una pregunta es de tipo *multioption*, en caso afirmativo recibe los votos como una cadena de enteros, donde en cada posición hay un número, ese número representa a la respuesta homónima y la posición determina la prioridad, siendo la posición 0 la más prioritaria y la última la menos. A la hora de calcular los resultados, se suman las posiciones de cada respuesta en cada votación, de esta manera la respuesta más prioritaria es la que tiene un valor menor. Finalmente se crea un diccionario dónde las claves son las respuestas y los valores son la puntuación de cada una, se ordena el diccionario en base a los valores y se obtiene el orden de prioridad.
 
 #### Visualización de Resultados
+El subsistema de visualización de resultados utiliza el recuento del Post-Procesado y muestra los resultados en función del tipo de votación.
+
+* Si la votación fue la básica de decide, no hace nada nuevo, muestra cada opción y la cantidad de veces que fue elegida.
+
+* Si la votación fue usando la Ley D'Hont, muestra unos resultados diferentes fruto de aplicar dicha ley, los propios resultados comentan cómo deben ser interpretados, la cantidad de escaños y el porcentaje mínimo de representación.
+
+* Si la votación fue usando Votación por Preferencia, se nos mostrará una tabla con cada respuesta y al lado el número correspondiente a la preferencia de esa respuesta.
+
 #### Cambios Realizados
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
