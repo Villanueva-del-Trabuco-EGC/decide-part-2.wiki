@@ -13,7 +13,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ## Resumen ejecutivo
 Por parte del grupo decide-part-2: se ha añadido la opción de registrarse como usuario de decide, usuario que podrá votar si se añade al censo, vía correo electrónico; importar censo a través de ficheros de datos tales como csv, datos que se cargan automáticamente como usuarios que pueden votar; crear una votación con escaños y poder votar, visualizando finalmente los datos según la Ley D'Hont; y la posibilidad de crear una votación por preferencia, donde el votante no selecciona una opción, sino que establece una prioridad sobre ellas, pudiendo finalmente visualizarlas de una forma diferente a las votaciones al uso.
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema
 Decide está compuesto por varios subsistemas que pueden funcionar de manera aislada, estos subsistemas se conectan entre sí para crear el sistema Decide. El conjunto de subsistemas y el propio sistema principal tienen definida una API la cuál puede ser consumida.
 
 A continuación se hablará de cómo el subsistema de Autenticación verifica que solo accedan los usuarios permitidos, el de Censo determina quién puede y quién no votar en cada votación, las votaciones se manejan con el subsistema de Votaciones, la Cabina de Votación permite votar usando una interfaz, estos votos se almacenan de forma cifrada usando el sistema de Almacenamiento de Votos, los recuentos se llevan a cabo con el sistema MixNet, estos votos se procesan con el sistema de PostProcesado, que transforma los resultados en algo más visual y por último estos resultados se muestran usando el subistema de Visualización de Resultados.
@@ -81,8 +81,67 @@ Los cambios realizados por decide-part-villanueva-del-trabuco-2 son:
  * Voto por Preferencia
  * Ley D'Hont
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+### Visión global del proceso de desarrollo
+A continuación, reflejamos todo el proceso de desarrollo descrito anteriormente mediante un ejemplo práctico de propuesta de cambio al sistema:
+
+En primer lugar, al encontrar una propuesta de cambio al sistema, en principio por alguien perteneciente a alguno de los dos equipos de desarrollo, esta se debate entre ambas parts mediante la celebración de una reunión acordada previamente entre todos los miembros. Durante el debate se presenta el cambio, se discute su impacto en el proyecto y las ventajas/desventajas de su aplicación.
+
+Una vez se apruebe mediante votación con mayoría simple, el cambio en sí deberá ser documentado y añadido a la primera de las herramientas que vamos a mencionar, GitHub Projects:
+
+En GitHub Projects tenemos un tablero con las tareas a realizar con 4 secciones; “TO DO”, “IN PROGRESS”, “IN REVIEW”, “DONE”, en la que se asocia cada tarea a su responsable y se va actualizando el estado de esta según avanza. Esto ha facilitado al grupo tener una visión más amplia sobre el estado general del proyecto, tanto de su part como la del otro grupo. La nueva tarea se añade a la columna “TO DO” y se asocia a un desarrollador, que será el encargado de realizar la tarea en sí.
+
+A continuación se crea la rama específica para la tarea, dentro del repositorio del part al que pertenezca el encargado de la tarea. Esta rama tendrá el nombre siguiente: tarea-nueva/uvus, cambiando ”tarea-nueva” por un nombre que represente bien el cambio y “uvus” por el uvus del encargado. En dicha rama solo debería trabajar dicho encargado, aunque en casos excepcionales, podrán hacerlo otros miembros del equipo.
+
+A partir de entonces, el encargado debe desarrollar los cambios pertinentes en el sistema para satisfacer el cambio propuesto, subiendo sus cambios periódicamente a su rama e integrándose con la rama master del repositorio.
+
+Para poder desarrollar una característica, el miembro del grupo descargará la rama correspondiente a su versión local del repositorio git. A continuación, abrirá el directorio de trabajo de la rama o bien mediante comandos git “git checkout” o bien, mediante la propia interfaz del VSCode.
+
+Una vez se termine la funcionalidad, se procederá a hacer un commit “atómico”, donde se incluirá únicamente los cambios pertinentes para realizar el cambio que quiere realizar.
+
+Alternativamente, si el cambio no es de código sino de archivos de configuración, se puede realizar el cambio sobre la rama desde VSCode en la web. para abrir VSCode en la web, simplemente se siguen los siguientes pasos:
+
+1. Diríjase a la rama apropiada del repo
+2. En la página principal de la rama del repo, pulse sobre el botón “.” de su teclado.
+3. A continuación, espere a que se cargue completamente la interfaz web
+4. Si se necesita de algún plugin de VSCode, puede buscar en la tienda de extensiones de code por si es compatible la que necesita.
+
+Una vez finalizados los cambios necesarios en local, el encargado debe terminar de subir los últimos cambios a su rama y seguidamente crear una pull request hacia master, donde se integran sus cambios con las demás funcionalidades del sistema.
+
+Desde master se van creando periódicamente pull requests para ir integrando los cambios con los del otro part. Los cambios desarrollados para satisfacer la nueva tarea deben pasar los workflows definidos en el repositorio.
+
+Se han utilizado las GitHub Actions para poder realizar diversas tareas. En concreto, hemos definido dos archivos de workflow en el repositorio que realizan diversos jobs:
+
+* El primer archivo ejecuta con varias versiones de Python y PostgreSQL los tests definidos en el proyecto DJango.
+
+* Este archivo además analiza el código de forma estática con una herramienta web llamada Codacy. Este análisis en principio está configurado en la acción para que se ejecute en todas las ramas, pero en Codacy también podemos configurar las ramas en las cuales nos interesa conocer los tests.
+
+* Finalmente el último está diseñado para que compile una imagen Docker siguiendo las instrucciones del Dockerfile incluido y que una vez lo compile satisfactoriamente lo suba a DockerHub, un repositorio oficial de imagenes Docker donde los usuarios podrán descargar cualquier imagen (incluida la subida anteriormente) ejecutando docker pull o docker run, por ejemplo.
+
+Además, el encargado de la tarea debe generar tests que comprueben el correcto funcionamiento de la funcionalidad añadida. En función de la tarea que estemos tratando, el diseño de los tests debe seguir uno de los siguientes patrones:
+
+* Particiones equivalentes (equivalent partitioning)
+Se divide el espacio de prueba en clases equivalentes
+Las particiones deben ser disjuntas
+Inconveniente: rápida explosión
+
+* Valores límite (boundary analysis)
+Según esta técnica los errores en los programas suelen estar en los valores límites de las entradas de un programa
+Se prueban los valores límite de las particiones equivalentes en caso de haberlas
+
+* Combinaciones: par-wise, n-wise
+Pairwise testing (también 2-wise testing). Es un método dentro de los llamados “combinatorios” que propone hacer pruebas sobre todas las posibles combinaciones de 2 parámetros de entrada.
+La hipótesis que maneja es que la mayoría de los errores son debidos a errores en un parámetro de entrada, la siguiente es la combinación de pares de parámetros de entrada, etc.
+
+* Errores conocidos (error guessing)
+Errores comunes según nuestra experiencia
+Ejemplo: cuándo se almacena un voto se puede almacenar con el mismo ID
+
+* Cobertura CRUD
+Para cada elemento persistente, se prueban todas sus operaciones CRUD
+Cada caso de prueba comienza por una C, seguida por todas las U y se termina por una D
+Tras cada C, U o D, se ejecuta una R que nos sirve de oráculo.
+
+Estos tests podrán ser tests unitarios, tests de carga, tests de vistas o tests de modelos.
 
 ### Entorno de desarrollo
 Para el desarrollo de este proyecto se usarán las siguientes herramientas:
