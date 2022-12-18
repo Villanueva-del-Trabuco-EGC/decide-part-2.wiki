@@ -40,6 +40,10 @@ En un principio una votación era algo simple, con las adiciones del grupo part 
 Es decir, ahora en el sistema de votación también se guardan y se usan más adelante para votar y visualizar, datos extra que facilitan la aplicación de la Ley D'Hont y la votación por preferencia. La Ley D'Hont utiliza la votación clásica, y a los resultados les aplica una serie de cálculos para obtenerlos de una forma más similar a unas elecciones políticas. La votación por preferencia te permite establecer un orden a todas las respuestas de una pregunta, orden el cuál se tendrá en cuenta a la hora de sacar los resultados y determinar qué respuesta es más popular entre los votantes.
 
 #### Cabina de Votación
+La cabina de votación es una interfaz básica donde se elige la respuesta que mejor se adapta a tus gustos o, en caso de la votación por prioridad, se establece el orden de tus gustos.
+
+No es más que una interfaz que hace uso de las votaciones, preguntas, censo y autenticación y las dota de sentido y coherencia.
+
 #### Almacenamiento de Votos
 #### Recuento/MixNet
 #### Post-Procesado
