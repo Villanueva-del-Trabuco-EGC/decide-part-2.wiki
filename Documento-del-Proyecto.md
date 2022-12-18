@@ -79,8 +79,121 @@ El subsistema de visualización de resultados utiliza el recuento del Post-Proce
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+### Entorno de desarrollo
+Para el desarrollo de este proyecto se usarán las siguientes herramientas:
+
+SISTEMA OPERATIVO:
+Linux
+
+ENTORNO DE DESARROLLO INTEGRADO:
+Microsoft Visual Studio Code
+
+LENGUAJES DE PROGRAMACIÓN:
+Python 3.8
+JavaScript
+
+LENGUAJE DE MARCADO:
+HTML
+
+BASE DE DATOS:
+Postgres
+
+FRAMEWORKS:
+Django 2
+Bootstrap 4
+
+TESTING:
+Selenium
+Locust
+
+
+NAVEGADORES WEB:
+
+Chrome
+
+Firefox
+
+
+
+DESPLIEGUE:
+
+Docker
+
+Vagrant
+
+
+
+
+
+En principio, como se recomienda en la asignatura, hemos decidido usar Linux como sistema operativo para el desarrollo de este proyecto, ya que es compatible con todos los programas y herramientas necesarios para esto, sobre todo con programas de despliegue como Docker o Vagrant.
+
+
+
+Como entorno de desarrollo se decidió por unanimidad hacer uso del IDE de Microsoft Visual Studio Code, el cual por experiencias anteriores ha sido el más cómodo y el que menos problemas ha provocado
+
+
+
+Principalmente Decide es un proyecto basado en el framework de python, Django, el cual es un framework de código abierto centrado en el desarrollo web a través, basandose en el patrón Modelo-Vista-Controlador. Esta tecnología permitió a los creadores de Decide crear los módulos anteriormente descritos y poder unificar e integrar estos en una web, por ello la mayoría de nuestros incrementos son funcionalidades desarrolladas en Python. 
+
+
+
+Como base de datos para guardar todos los objetos de los modelos de este proyecto se usa postgres.
+
+
+
+Por otro lado, en la parte web se usa HTML para crear las diferentes páginas de la web, acompañado del framework de Bootstrap el cual le proporciona funcionalidades esenciales, además de usar pequeños scripts dentro de este HTML para seleccionar el contenido que deseamos mostrar, para ello se hace uso del lenguaje de programación JavaScript.
+
+
+
+Para el testeo del proyecto, además de pruebas unitarias, se usará Selenium, el cual es un conjunto de herramientas de automatización de pruebas software para navegadores web, estas se han usado para testear las vistas de las páginas web y comprobar el correcto funcionamiento de estas. También se ha usado Locust, el cual es una herramienta de pruebas de carga.
+
+
+
+En cuanto a navegadores web, se usan Chrome y Firefox, los desarrolladores usan Firefox como navegador principal para la navegación por la web y Chrome está ligado a Selenium, el cual hace uso de este navegador para llevar a cabo sus pruebas de visualización y navegación.
+
+
+
+A continuación se darán las instrucciones para descargar el proyecto decide y para saber como configurar y arrancar decide, todo esto desde el sistema operativo Linux.
+
+
+
+- Descargue este proyecto ya sea desde él .zip de GitHub o clonándolo desde la terminal de Linux, en caso de tener instalado git, con git clone.
+
+
+
+-Instale python con: sudo apt update && sudo apt upgrade -y sudo add-apt-repository ppa:deadsnakes/ppa -y sudo apt update sudo apt install python3.8 python3.8-dev python3.8-venv python3-pip postgresql libpq-dev -y
+
+
+
+-Instale Chromium y sus drivers para el correcto funcionamiento de los tests con: sudo apt install chromium-browser chromium-chromedriver
+
+
+
+-Crea un entorno virtual e instale las dependencias necesarias para el arranque de decide: python3.8 -m venv pyEnv source pyEnv/bin/activate cd decide python3.8 -m pip install -r requirements.txt
+
+
+
+-Despues creamos y configuramos la base de datos de postgres con: sudo su - postgres -c /etc/init.d/postgresql restart sudo su - postgres -c psql -c "create user decide with password 'decide'" sudo su - postgres psql -c "create database decide owner decide"
+
+
+
+-Se crea un local_settings local con: cd decide cp local_settings.gactions.py local_settings.py
+
+
+
+-Se hace las migraciones necesarias para aplicar los cambios con: python3.8 ./manage.py migrate
+
+
+
+-Se crea un superusuario para actuar como admin de la web con: python3.8 ./manage.py createsuperuser
+
+
+
+-Se cargan los archivos de traducción con: django-admin compilemessages && django-admin makemessages
+
+
+
+-Y ya estaría configurado todo para poder iniciar decide con: python3.8 ./manage.py runserver
 
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
