@@ -59,6 +59,12 @@ Al hacer un recuento de los resultados se necesitan los votos de vuelta, sin cif
 Estos datos sin cifrar nunca se guardan en la base de datos, más bien son tratados de forma directa por el siguiente subsistema, el Post-Procesado.
 
 #### Post-Procesado
+El Post-Procesado se encarga de recibir los datos sin cifrar y contarlos para obtener unos resultados. En una votación concreta se obtiene la cantidad de veces que fueron votadas cada una de las respuestas y de esa forma se calcula el total de esa respuesta.
+
+Con la adición de la Ley D'Hont, el Post-Procesado detecta si la votación tiene más de 0 escaños, y en ese caso determina que hay que procesarla como una votación usando la implementación de la Ley D'Hont.
+
+En el caso de las preguntas con prioridad, el sistema de Post-Procesado detecta si una pregunta es de tipo *multioption*, en caso afirmativo recibe los votos como una cadena de enteros, donde en cada posición hay un número, ese número representa a la respuesta homónima y la posición determina la prioridad, siendo la posición 0 la más prioritaria y la última la menos. A la hora de calcular los resultados, se suman las posiciones de cada respuesta en cada votación, de esta manera la respuesta más prioritaria es la que tiene un valor menor. Finalmente se crea un diccionario dónde las claves son las respuestas y los valores son la puntuación de cada una, se ordena el diccionario en base a los valores y se obtiene el orden de prioridad.
+
 #### Visualización de Resultados
 #### Cambios Realizados
 
