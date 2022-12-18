@@ -13,14 +13,14 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ## Resumen ejecutivo
 Por parte del grupo decide-part-2: se ha añadido la opción de registrarse como usuario de decide, usuario que podrá votar si se añade al censo, vía correo electrónico; importar censo a través de ficheros de datos tales como csv, datos que se cargan automáticamente como usuarios que pueden votar; crear una votación con escaños y poder votar, visualizando finalmente los datos según la Ley D'Hont; y la posibilidad de crear una votación por preferencia, donde el votante no selecciona una opción, sino que establece una prioridad sobre ellas, pudiendo finalmente visualizarlas de una forma diferente a las votaciones al uso.
 
-\* En el incremento de Autenticación por Correo Electrónico hubo que cancelar diversos tests que se crearon con Locust. La idea era poder ver la capacidad de carga de la página de registro, pero tras consultarlo en el Seguimiento de Teoría del M3 se tuvo que descartar. El problema radicaba en la utilización de los servicios de Google, ya que tras realizar cierta cantidad de peticiones la dirección de email se bloqueaba y dejaba de funcionar. Por tanto, para solucionar este problema, nos veíamos obligados a pagar una mensualidad a Google para poder mandar una cantidad de peticiones razonable como para realizar pruebas sin que la dirección de correo fuera anulada.
+\* *En el incremento de Autenticación por Correo Electrónico hubo que cancelar diversos tests que se crearon con Locust. La idea era poder ver la capacidad de carga de la página de registro, pero tras consultarlo en el Seguimiento de Teoría del M3 se tuvo que descartar. El problema radicaba en la utilización de los servicios de Google, ya que tras realizar cierta cantidad de peticiones la dirección de email se bloqueaba y dejaba de funcionar. Por tanto, para solucionar este problema, nos veíamos obligados a pagar una mensualidad a Google para poder mandar una cantidad de peticiones razonable como para realizar pruebas sin que la dirección de correo fuera anulada.*
 
 ### Descripción del sistema
 Decide está compuesto por varios subsistemas que pueden funcionar de manera aislada, estos subsistemas se conectan entre sí para crear el sistema Decide. El conjunto de subsistemas y el propio sistema principal tienen definida una API la cuál puede ser consumida.
 
 A continuación se hablará de cómo el subsistema de Autenticación verifica que solo accedan los usuarios permitidos, el de Censo determina quién puede y quién no votar en cada votación, las votaciones se manejan con el subsistema de Votaciones, la Cabina de Votación permite votar usando una interfaz, estos votos se almacenan de forma cifrada usando el sistema de Almacenamiento de Votos, los recuentos se llevan a cabo con el sistema MixNet, estos votos se procesan con el sistema de PostProcesado, que transforma los resultados en algo más visual y por último estos resultados se muestran usando el subistema de Visualización de Resultados.
 
-Finalmente se enumerarán los cambios realizados por el part 2
+Finalmente se enumerarán los cambios realizados por el part 2.
 
 #### Autenticación
 Decide es una aplicación para votar de manera online, algo básico es la autenticación de los usuarios. Es fundamental ofrecer un buen servicio a la hora de iniciar sesión, pero a su vez es importante no poner las cosas especialmente difíciles, la aplicación por defecto permite iniciar sesión con un usuario y una contraseña.
@@ -78,10 +78,10 @@ El subsistema de visualización de resultados utiliza el recuento del Post-Proce
 
 #### Cambios Realizados
 Los cambios realizados por decide-part-villanueva-del-trabuco-2 son:
- * Importación del Censo
- * Autenticación por Correo Electrónico
- * Voto por Preferencia
- * Ley D'Hont
+ * Importación del Censo.
+ * Autenticación por Correo Electrónico.
+ * Voto por Preferencia.
+ * Ley D'Hont.
 
 ### Visión global del proceso de desarrollo
 A continuación, reflejamos todo el proceso de desarrollo descrito anteriormente mediante un ejemplo práctico de propuesta de cambio al sistema:
@@ -102,9 +102,9 @@ Una vez se termine la funcionalidad, se procederá a hacer un commit “atómico
 
 Alternativamente, si el cambio no es de código sino de archivos de configuración, se puede realizar el cambio sobre la rama desde VSCode en la web. para abrir VSCode en la web, simplemente se siguen los siguientes pasos:
 
-1. Diríjase a la rama apropiada del repo
+1. Diríjase a la rama apropiada del repo.
 2. En la página principal de la rama del repo, pulse sobre el botón “.” de su teclado.
-3. A continuación, espere a que se cargue completamente la interfaz web
+3. A continuación, espere a que se cargue completamente la interfaz web.
 4. Si se necesita de algún plugin de VSCode, puede buscar en la tienda de extensiones de code por si es compatible la que necesita.
 
 Una vez finalizados los cambios necesarios en local, el encargado debe terminar de subir los últimos cambios a su rama y seguidamente crear una pull request hacia master, donde se integran sus cambios con las demás funcionalidades del sistema.
@@ -122,25 +122,25 @@ Se han utilizado las GitHub Actions para poder realizar diversas tareas. En conc
 Además, el encargado de la tarea debe generar tests que comprueben el correcto funcionamiento de la funcionalidad añadida. En función de la tarea que estemos tratando, el diseño de los tests debe seguir uno de los siguientes patrones:
 
 * Particiones equivalentes (equivalent partitioning)
-Se divide el espacio de prueba en clases equivalentes
-Las particiones deben ser disjuntas
-Inconveniente: rápida explosión
+Se divide el espacio de prueba en clases equivalentes.
+Las particiones deben ser disjuntas.
+Inconveniente: rápida explosión.
 
 * Valores límite (boundary analysis)
-Según esta técnica los errores en los programas suelen estar en los valores límites de las entradas de un programa
-Se prueban los valores límite de las particiones equivalentes en caso de haberlas
+Según esta técnica los errores en los programas suelen estar en los valores límites de las entradas de un programa.
+Se prueban los valores límite de las particiones equivalentes en caso de haberlas.
 
 * Combinaciones: par-wise, n-wise
 Pairwise testing (también 2-wise testing). Es un método dentro de los llamados “combinatorios” que propone hacer pruebas sobre todas las posibles combinaciones de 2 parámetros de entrada.
 La hipótesis que maneja es que la mayoría de los errores son debidos a errores en un parámetro de entrada, la siguiente es la combinación de pares de parámetros de entrada, etc.
 
 * Errores conocidos (error guessing)
-Errores comunes según nuestra experiencia
-Ejemplo: cuándo se almacena un voto se puede almacenar con el mismo ID
+Errores comunes según nuestra experiencia.
+Ejemplo: cuándo se almacena un voto se puede almacenar con el mismo ID.
 
 * Cobertura CRUD
-Para cada elemento persistente, se prueban todas sus operaciones CRUD
-Cada caso de prueba comienza por una C, seguida por todas las U y se termina por una D
+Para cada elemento persistente, se prueban todas sus operaciones CRUD.
+Cada caso de prueba comienza por una C, seguida por todas las U y se termina por una D.
 Tras cada C, U o D, se ejecuta una R que nos sirve de oráculo.
 
 Estos tests podrán ser tests unitarios, tests de carga, tests de vistas o tests de modelos.
@@ -177,7 +177,7 @@ Docker y Vagrant
 
 En principio, como se recomienda en la asignatura, hemos decidido usar Linux como sistema operativo para el desarrollo de este proyecto, ya que es compatible con todos los programas y herramientas necesarios para esto, sobre todo con programas de despliegue como Docker o Vagrant.
 
-Como entorno de desarrollo se decidió por unanimidad hacer uso del IDE de Microsoft Visual Studio Code, el cual por experiencias anteriores ha sido el más cómodo y el que menos problemas ha provocado
+Como entorno de desarrollo se decidió por unanimidad hacer uso del IDE de Microsoft Visual Studio Code, el cual por experiencias anteriores ha sido el más cómodo y el que menos problemas ha provocado.
 
 Principalmente Decide es un proyecto basado en el framework de python, Django, el cual es un framework de código abierto centrado en el desarrollo web a través, basandose en el patrón Modelo-Vista-Controlador. Esta tecnología permitió a los creadores de Decide crear los módulos anteriormente descritos y poder unificar e integrar estos en una web, por ello la mayoría de nuestros incrementos son funcionalidades desarrolladas en Python. 
 
