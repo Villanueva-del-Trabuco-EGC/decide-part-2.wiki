@@ -10,6 +10,18 @@
 * Cabezas Villalba, Juan Pablo
 * Moreno Calderón, Álvaro
 
+## Resumen de total de reuniones empleadas en el equipo
+
+Total de reuniones: 6
+
+Total de reuniones presenciales: 2
+
+Total de reuniones virtuales: 4
+
+Total de tiempo empleado en reuniones presenciales: 5 horas
+
+Total de tiempo empleado en reuniones virtuales: 14 horas
+
 ### 18/11/2022 ACTA 2022-01
 
 #### Asistentes: Todos los miembros tanto de villaueva-del-trabuco-1 como villaueva-del-trabuco-2
