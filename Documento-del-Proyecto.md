@@ -33,6 +33,12 @@ El sistema con el que se añade un censo a decide es muy rudimentario, a mano, d
 Nuestro equipo ha desarrollado la capacidad de importar, es decir, leer, ficheros de tipo csv y similares en los cuáles están los datos de los votantes. Accediendo a la funcionalidad, tras crear una votación y con varios golpes de ratón, se pueden agregar 1000, 10000, o la cantidad de usuarios que se necesiten a una votación concreta.
 
 #### Votaciones
+Una votación está compuesta por preguntas, y la relación usuarios/votación es lo que antes hemos denominado censo.
+
+En un principio una votación era algo simple, con las adiciones del grupo part 2, ahora en una votación se pueden establecer un número de escaños y un mínimo de porcentaje de representación, que se usará para aplicar la ley D'Hont. Además se puede establecer que un conjunto de preguntas sean de tipo *multioption*, esto es, votación por preferencia.
+
+Es decir, ahora en el sistema de votación también se guardan y se usan más adelante para votar y visualizar, datos extra que facilitan la aplicación de la Ley D'Hont y la votación por preferencia. La Ley D'Hont utiliza la votación clásica, y a los resultados les aplica una serie de cálculos para obtenerlos de una forma más similar a unas elecciones políticas. La votación por preferencia te permite establecer un orden a todas las respuestas de una pregunta, orden el cuál se tendrá en cuenta a la hora de sacar los resultados y determinar qué respuesta es más popular entre los votantes.
+
 #### Cabina de Votación
 #### Almacenamiento de Votos
 #### Recuento/MixNet
