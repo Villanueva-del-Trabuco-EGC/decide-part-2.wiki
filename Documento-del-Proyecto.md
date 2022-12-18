@@ -1,11 +1,11 @@
 ### Indicadores del proyecto
-
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+[Cabezas Villalba, Juan Pablo](https://github.com/juacabvil) | 60 | 14 | 419+ 115- | ZZ | 4 | Importación del Censo 
+[Martínez Jaén, Javier](https://github.com/javmarjae) | 60 | 20 | 318+ 131- | ZZ | 0 | Autenticación por Correo Electrónico 
+[Moreno Calderón, Álvaro](https://github.com/alvmorcal1) | 60 | 14 |  421+ 70- | ZZ | 1 | Voto por Preferencia
+[Soto Santos, Pedro Luis](https://github.com/plss12) | 60 | 13 |  690+ 244- | ZZ | 2 | Ley D'Hont | 
+**TOTAL** | 240  | 61 | 1848+ 560- | tZZ | 7 |
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
