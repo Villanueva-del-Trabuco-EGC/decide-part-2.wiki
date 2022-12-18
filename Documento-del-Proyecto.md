@@ -8,7 +8,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 **TOTAL** | 240  | 61 | 1848+ 560- | tZZ | 7 |
 
 ### Integración con otros equipos
-* [decide-part-villanueva-de-trabuco-1](https://github.com/Villanueva-del-Trabuco-EGC/decide-part-1): Los dos grupos tienen sus repositorios correspondientes villanueva del trabuco 1 y 2 donde desarrollaran las funcionalidades dentro de sus repositorios por ramas y luego subirán dichos cambios a los repositorios ya comentados y al repositorio general villanueva del trabuco. Los miembros del equipo trabajaremos en ramas individuales donde desarrollarán las tareas que se han asignado.
+* [decide-part-villanueva-de-trabuco-1](https://github.com/Villanueva-del-Trabuco-EGC/decide-part-1): Los dos grupos tienen sus repositorios correspondientes villanueva del trabuco 1 y 2 donde desarrollarán las funcionalidades dentro de sus repositorios por ramas y luego subirán dichos cambios a los repositorios ya comentados y al repositorio general [villanueva del trabuco](https://github.com/Villanueva-del-Trabuco-EGC/decide). Los miembros del equipo trabajaremos en ramas individuales donde se desarrollarán las tareas que se han asignado.
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
