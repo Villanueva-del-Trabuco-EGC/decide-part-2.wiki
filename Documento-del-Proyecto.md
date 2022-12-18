@@ -16,7 +16,19 @@ Por parte del grupo decide-part-2: se ha añadido la opción de registrarse como
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Decide está compuesto por varios subsistemas que pueden funcionar de manera aislada, estos subsistemas se conectan entre sí para crear el sistema Decide. El conjunto de subsistemas y el propio sistema principal tienen definida una API la cuál puede ser consumida.
 
-A continuación se hablará de cómo el subsistema de Autenticación verifica que solo accedan los usuarios permitidos, el de Censo determina quién puede y quién no votar en cada votación, las votaciones se manejan con el subsistema de Votaciones, la Cabina de Votación permite votar usando una interfaz, estos votos se almacenan de forma cifrada usando el sistema de Almacenamiento de Votos, los recuentos se llevan a cabo con el sistema MixNet, estos votos se procesan con el sistema de PostProcesado, que transforma los resultados en algo más visual y por último estos resultados se muestran usando el subistema de Visualización de Resultados
+A continuación se hablará de cómo el subsistema de Autenticación verifica que solo accedan los usuarios permitidos, el de Censo determina quién puede y quién no votar en cada votación, las votaciones se manejan con el subsistema de Votaciones, la Cabina de Votación permite votar usando una interfaz, estos votos se almacenan de forma cifrada usando el sistema de Almacenamiento de Votos, los recuentos se llevan a cabo con el sistema MixNet, estos votos se procesan con el sistema de PostProcesado, que transforma los resultados en algo más visual y por último estos resultados se muestran usando el subistema de Visualización de Resultados.
+
+Finalmente se enumerarán los cambios realizados por el part 2
+
+#### Autenticación
+#### Censo
+#### Votaciones
+#### Cabina de Votación
+#### Almacenamiento de Votos
+#### Recuento/MixNet
+#### Post-Procesado
+#### Visualización de Resultados
+#### Cambios Realizados
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
