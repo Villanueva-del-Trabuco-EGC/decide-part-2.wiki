@@ -5,11 +5,10 @@
 ### Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del equipo
-* Soto Santos, Pedro Luis
-* Martínez Jaén, Javier
-* Cabezas Villalba, Juan Pablo
-* Moreno Calderón, Álvaro
-
+* [Soto Santos, Pedro Luis](https://github.com/plss12)
+* [Martínez Jaén, Javier](https://github.com/javmarjae)
+* [Cabezas Villalba, Juan Pablo](https://github.com/juacabvil)
+* [Moreno Calderón, Álvaro](https://github.com/alvmorcal1)
 ## Resumen de total de reuniones empleadas en el equipo
 
 Total de reuniones: 6
