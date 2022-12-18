@@ -82,35 +82,35 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 ### Entorno de desarrollo
 Para el desarrollo de este proyecto se usarán las siguientes herramientas:
 
-#### SISTEMA OPERATIVO:
+##### SISTEMA OPERATIVO:
 Linux
 
-#### ENTORNO DE DESARROLLO INTEGRADO:
+##### ENTORNO DE DESARROLLO INTEGRADO:
 Microsoft Visual Studio Code
 
-#### LENGUAJES DE PROGRAMACIÓN:
+##### LENGUAJES DE PROGRAMACIÓN:
 Python 3.8
 JavaScript
 
-#### LENGUAJE DE MARCADO:
+##### LENGUAJE DE MARCADO:
 HTML
 
-#### BASE DE DATOS:
+##### BASE DE DATOS:
 Postgres
 
-#### FRAMEWORKS:
+##### FRAMEWORKS:
 Django 2
 Bootstrap 4
 
-#### TESTING:
+##### TESTING:
 Selenium
 Locust
 
-#### NAVEGADORES WEB:
+##### NAVEGADORES WEB:
 Chrome
 Firefox
 
-#### DESPLIEGUE:
+##### DESPLIEGUE:
 Docker
 Vagrant
 
