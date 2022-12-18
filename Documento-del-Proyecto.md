@@ -212,7 +212,19 @@ A continuación se darán las instrucciones para descargar el proyecto decide y 
 * Y ya estaría configurado todo para poder iniciar decide con: python3.8 ./manage.py runserver
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Para este apartado vamos a usar un ejemplo de propuesta de cambio.
+
+* Propuesta de cambio: Cambiar base de datos de postgres a sqlite
+
+Antes de empezar a desarrollar este cambio, se acuerda una reunión en la que deben asistir todos los parts, para en ella, la persona o personas que han encontrado esta posible propuesta de cambio, la presenten y cuenten las ventajas y desventajas que podría tener, después se discuten los impactos en el proyecto con las demás funcionalidades para ver si se puede implementar sin problema, tras esto se acepta o no se acepta el desarrollo de este cambio entre todos los integrantes de ambos parts.
+
+Si el resultado es positivo para la realización de este cambio se empieza a documentar el cambio y se añade al tablero del proyect en la columna "TO DO" y se asocia al desarrollador responsable de realizar e implementar este cambio.
+
+Tras tener un desarrollador asociado, se crea la rama a partir de master del repositorio del part al que pertenezca para el desarrollo de la tarea, nombrada siguiendo lo definido en los documentos de gestión de código, en este caso quedaría así:
+
+* cambiar-BD/miembro
+
+Siendo miembre el UVUS del desarrollador al que se le asocia a tarea. Tras esto el miembro desarrollará la tarea cumpliendo los requisitos necesarios para el buen funcionamiento de la tarea, pero primero deberá clonar el repositorio con "git clone" y moverse a su rama con "git checkout cambiar-BD/miembro". Cuando tenga cambios para subir utilizará "git add .", "git commit -m '[LABEL] Título \n\n Descripción de los cambios" y "git push origin cambiar-BD/miembro". Tras esto estarán los cambios en el repositorio en su rama y para subirlos al master se deberá hacer una pull request asociando un reviewer para comprobar que todo esta bién antes de juntarlo, este revisor será uno de los miembros del part al que corresponda la tarea. Una vez acabada la tarea se actualizará su estado en el tablero del proyecto. Si surge alguna incidencia con la tarea, cualquier miembro esta abierto a iniciar una issue y asociarla a la tarea, siguiendo los pasos que se explican en la gestión de incidencias del proyecto.
 
 ### Conclusiones y trabajo futuro
 El equipo ha adquirido y desarrollado nuevas habilidades de cara a trabajar en proyectos de mayores dimensiones a los previamente vistos. La utilización de una tecnología no vista previamente ha supuesto una mejora en la capacidad de adaptación individual de cada miembro.
