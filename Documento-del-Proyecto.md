@@ -21,6 +21,10 @@ A continuación se hablará de cómo el subsistema de Autenticación verifica qu
 Finalmente se enumerarán los cambios realizados por el part 2
 
 #### Autenticación
+Decide es una aplicación para votar de manera online, algo básico es la autenticación de los usuarios. Es fundamental ofrecer un buen servicio a la hora de iniciar sesión, pero a su vez es importante no poner las cosas especialmente difíciles, la aplicación por defecto permite iniciar sesión con un usuario y una contraseña.
+
+Nuestro equipo además pensó adecuado facilitar la capacidad de registro del sistema, de esta forma se ha implementado un registro vía correo electrónico, un usuario introduce su correo, la contraseña que quiere en el sistema y el usuario, entonces recibe un correo electrónico con un enlace al cuál debe ir para verificar su cuenta, y a partir de entonces iniciar sesión con ella. De esta forma se añade un paso extra de seguridad pero a la vez simpleza al sistema.
+
 #### Censo
 #### Votaciones
 #### Cabina de Votación
