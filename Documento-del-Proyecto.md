@@ -13,6 +13,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ## Resumen ejecutivo
 Por parte del grupo decide-part-2: se ha añadido la opción de registrarse como usuario de decide, usuario que podrá votar si se añade al censo, vía correo electrónico; importar censo a través de ficheros de datos tales como csv, datos que se cargan automáticamente como usuarios que pueden votar; crear una votación con escaños y poder votar, visualizando finalmente los datos según la Ley D'Hont; y la posibilidad de crear una votación por preferencia, donde el votante no selecciona una opción, sino que establece una prioridad sobre ellas, pudiendo finalmente visualizarlas de una forma diferente a las votaciones al uso.
 
+\* En el incremento de Autenticación por Correo Electrónico hubo que cancelar diversos tests que se crearon con Locust. La idea era poder ver la capacidad de carga de la página de registro, pero tras consultarlo en el Seguimiento de Teoría del M3 se tuvo que descartar. El problema radicaba en la utilización de los servicios de Google, ya que tras realizar cierta cantidad de peticiones la dirección de email se bloqueaba y dejaba de funcionar. Por tanto, para solucionar este problema, nos veíamos obligados a pagar una mensualidad a Google para poder mandar una cantidad de peticiones razonable como para realizar pruebas sin que la dirección de correo fuera anulada.
+
 ### Descripción del sistema
 Decide está compuesto por varios subsistemas que pueden funcionar de manera aislada, estos subsistemas se conectan entre sí para crear el sistema Decide. El conjunto de subsistemas y el propio sistema principal tienen definida una API la cuál puede ser consumida.
 
@@ -217,14 +219,14 @@ El equipo ha adquirido y desarrollado nuevas habilidades de cara a trabajar en p
 
 A continuación se enuncian algunas mejoras a tener en cuenta para futuros cursos.
 
-DJango 4
+* DJango 4
 
 Vemos primordial la actualización del proyecto a la versión 4 de DJango. Consideramos que la utilizada en Decide es algo antigua y una actualización de la tecnología supondría una mejora en rendimiento, facilidad de adaptación y programación, y una menor cantidad de incompatibilidades con librerías externas.
 
-Mejora visual de Decide
+* Mejora visual de Decide
 
 La propia aplicación de Decide debería ser más fácil de utilizar para un usuario. Por una parte vemos esto como algo positivo, ya que supone un reto para el equipo, pero acaba siendo algo más tedioso que beneficioso para el desarrollo y el trabajo común. Proponemos la creación de una interfaz general, básica, para mejorar la navegación a través de la propia página decide y hacerla más visual.
 
-Utilización de otra base de datos
+* Utilización de otra base de datos
 
 Para mayor compatibilidad con el despliegue online se podría proponer la utilización de otra base de datos diferente a sqlite, como MySQL o similares. Esta proposición nos parece de vital importancia ya que la base de datos actual nos ha dado una gran cantidad de problemas con el despliegue online, ya que una gran cantidad de servicios nos daban error por la utilización de sqlite.
