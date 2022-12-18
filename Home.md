@@ -12,3 +12,6 @@
 | [Moreno Calderón, Álvaro](https://github.com/alvmorcal1)|10|
 | [Soto Santos, Pedro Luis](https://github.com/plss12)|10|
 
+## Enlaces de Interés
+* [Villanueva del Trabuco repositorio general](https://github.com/Villanueva-del-Trabuco-EGC/decide)
+* [Villanueva del Trabuco repositorio propio de part-2](https://github.com/Villanueva-del-Trabuco-EGC/decide-part-2)
