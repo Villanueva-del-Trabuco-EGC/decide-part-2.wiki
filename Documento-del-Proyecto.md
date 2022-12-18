@@ -75,6 +75,11 @@ El subsistema de visualización de resultados utiliza el recuento del Post-Proce
 * Si la votación fue usando Votación por Preferencia, se nos mostrará una tabla con cada respuesta y al lado el número correspondiente a la preferencia de esa respuesta.
 
 #### Cambios Realizados
+Los cambios realizados por decide-part-villanueva-del-trabuco-2 son:
+ * Importación del Censo
+ * Autenticación por Correo Electrónico
+ * Voto por Preferencia
+ * Ley D'Hont
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
