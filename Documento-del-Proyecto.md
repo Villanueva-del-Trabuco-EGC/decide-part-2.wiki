@@ -54,9 +54,9 @@ La tarea de Votación por Preferencia ha modificado de manera leve la forma en q
 #### Recuento/MixNet
 El Recuento se lleva a cabo usando la funcionalidad Tally de decide, como se ha comentado anteriormente, decide cifra los votos justo al votar, de forma que nadie puede ver los resultados de manera directa, ni siquiera robando la base de datos.
 
-Al hacer un recuento de los resultados se necesitan los votos de vuelta, sin cifrar, aquí entra en juego el MixNet, este subsitema se puede entender como una red de ordenadores que generan una clave compartida a la hora de cifrar los datos y qué, a la hora de hacer el recuento se vuelven a poner de acuerdo para desifrarlos.
+Al hacer un recuento de los resultados se necesitan los votos de vuelta, sin cifrar, aquí entra en juego el MixNet, este subsistema se puede entender como una red de ordenadores que generan una clave compartida a la hora de cifrar los datos y qué, a la hora de hacer el recuento se vuelven a poner de acuerdo para descifrarlos.
 
-Estos datos sin cifrar nunca se guardan en la base de datos, más bien son tratados de forma directa por el siguiente subsitema, el Post-Procesado.
+Estos datos sin cifrar nunca se guardan en la base de datos, más bien son tratados de forma directa por el siguiente subsistema, el Post-Procesado.
 
 #### Post-Procesado
 #### Visualización de Resultados
