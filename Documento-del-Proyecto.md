@@ -89,8 +89,7 @@ Linux
 Microsoft Visual Studio Code
 
 ##### LENGUAJES DE PROGRAMACIÓN:
-Python 3.8
-JavaScript
+Python 3.8 y JavaScript
 
 ##### LENGUAJE DE MARCADO:
 HTML
@@ -99,20 +98,16 @@ HTML
 Postgres
 
 ##### FRAMEWORKS:
-Django 2
-Bootstrap 4
+Django 2 y Bootstrap 4
 
 ##### TESTING:
-Selenium
-Locust
+Selenium y Locust
 
 ##### NAVEGADORES WEB:
-Chrome
-Firefox
+Chrome y Firefox
 
 ##### DESPLIEGUE:
-Docker
-Vagrant
+Docker y Vagrant
 
 En principio, como se recomienda en la asignatura, hemos decidido usar Linux como sistema operativo para el desarrollo de este proyecto, ya que es compatible con todos los programas y herramientas necesarios para esto, sobre todo con programas de despliegue como Docker o Vagrant.
 
