@@ -1,7 +1,7 @@
 ### Indicadores del proyecto
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Cabezas Villalba, Juan Pablo](https://github.com/juacabvil) | 60 | 14 | 419+ 115- | ZZ | 4 | Importación del Censo 
+[Cabezas Villalba, Juan Pablo](https://github.com/juacabvil) | 60 | 14 | 419+ 115- | 6 | 4 | Importación del Censo 
 [Martínez Jaén, Javier](https://github.com/javmarjae) | 60 | 20 | 318+ 131- | 2\* | 0 | Autenticación por Correo Electrónico 
 [Moreno Calderón, Álvaro](https://github.com/alvmorcal1) | 60 | 14 |  421+ 70- | 6 | 1 | Voto por Preferencia
 [Soto Santos, Pedro Luis](https://github.com/plss12) | 60 | 13 |  690+ 244- | ZZ | 2 | Ley D'Hont | 
