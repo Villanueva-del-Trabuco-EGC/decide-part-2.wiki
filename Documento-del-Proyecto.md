@@ -52,6 +52,12 @@ Un voto almacenado tiene un ID del votante, un ID de la votación, un valor a y 
 La tarea de Votación por Preferencia ha modificado de manera leve la forma en que se almacenan votos, ya que en lugar de guardar la opción correspondiente a lo que eligió el usuario, se guarda un número que determina el orden de prioridad de las respuestas, este número se cifra de igual forma que los votos tradicionales.
 
 #### Recuento/MixNet
+El Recuento se lleva a cabo usando la funcionalidad Tally de decide, como se ha comentado anteriormente, decide cifra los votos justo al votar, de forma que nadie puede ver los resultados de manera directa, ni siquiera robando la base de datos.
+
+Al hacer un recuento de los resultados se necesitan los votos de vuelta, sin cifrar, aquí entra en juego el MixNet, este subsitema se puede entender como una red de ordenadores que generan una clave compartida a la hora de cifrar los datos y qué, a la hora de hacer el recuento se vuelven a poner de acuerdo para desifrarlos.
+
+Estos datos sin cifrar nunca se guardan en la base de datos, más bien son tratados de forma directa por el siguiente subsitema, el Post-Procesado.
+
 #### Post-Procesado
 #### Visualización de Resultados
 #### Cambios Realizados
