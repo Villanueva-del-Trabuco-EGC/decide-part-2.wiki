@@ -45,6 +45,12 @@ La cabina de votación es una interfaz básica donde se elige la respuesta que m
 No es más que una interfaz que hace uso de las votaciones, preguntas, censo y autenticación y las dota de sentido y coherencia.
 
 #### Almacenamiento de Votos
+Una vez se ha votado se puede decidir terminar la votación y almacenar estos votos, a la hora de almacenar entra en juego el subsistema Almacenamiento de Votos. Los votos además se almacenan cifrados, utilizando concretamente el algoritmo de ElGamal, cuando una persona vota, este voto se envía a la base de datos ya cifrado, nadie puede saber la elección del votante.
+
+Un voto almacenado tiene un ID del votante, un ID de la votación, un valor a y un valor b, estos dos últimos valores se generan usando el algoritmo de cifrado y son números muy grandes que no dan información sobre la votación.
+
+La tarea de Votación por Preferencia ha modificado de manera leve la forma en que se almacenan votos, ya que en lugar de guardar la opción correspondiente a lo que eligió el usuario, se guarda un número que determina el orden de prioridad de las respuestas, este número se cifra de igual manera que los votos tradicionales.
+
 #### Recuento/MixNet
 #### Post-Procesado
 #### Visualización de Resultados
